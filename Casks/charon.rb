@@ -1,6 +1,6 @@
 cask "charon" do
-  version "1.4.1"
-  sha256 "d56dbcbc217ebbbccc6fa4e27a572f4be369ee1f22178040f1882bfb878b2a39"
+  version "1.5.0"
+  sha256 "3eeb023c166eacac3916122e8d0282c334e8001bfd84c868730cc6ebd7c4ba55"
 
   url "https://release.lucasraffalli.com/charon/Charon_#{version}_aarch64.dmg"
   name "Charon"
